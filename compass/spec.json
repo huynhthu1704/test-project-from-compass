@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "stack": "Static web app (HTML/JS ES modules), node:test, GitHub Pages",
+  "features": [
+    {
+      "id": "F-001",
+      "name": "Nutrition tracking app",
+      "idea": {
+        "intent": "Nutrition tracking app",
+        "problem": "",
+        "users": [],
+        "outcomeMetric": "",
+        "scopeIn": [],
+        "scopeOut": [],
+        "risks": []
+      },
+      "createdAt": "2026-11-27T10:24:59.365Z"
+    }
+  ],
+  "requirements": [],
+  "tests": [],
+  "decisions": []
+}
